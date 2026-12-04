@@ -23,6 +23,7 @@ https://raw.githubusercontent.com/Yumesion/extensions/main/index.json
 | **ScanManga (non officiel)** | 🇫🇷 Français | 1.6.9 | MIXED | scan-manga.com |
 | **Solaris Scans** | 🇫🇷 Français | 1.6.2 | SAFE (SFW uniquement) | solaris-scans.fr |
 | **Yurei Scan** | 🇫🇷 Français | 1.6.2 | MIXED (SFW + 18+) | yurei-scan.fr |
+| **Celestial Scan** | 🇫🇷 Français | 1.6.1 | MIXED | celestial-scan.com |
 
 ## Notes par extension
 
@@ -35,6 +36,7 @@ https://raw.githubusercontent.com/Yumesion/extensions/main/index.json
 - **ScanManga (non officiel)** : **migrée en `KeiSource` libVersion 1.6**. Source « non officielle » (le site casse activement les scrapers). Lecteur protégé par anti-bot LEL (fingerprint GPU + tokens) ; lecture validée sur IP française. Peut se dégrader si le site durcit sa protection.
 - **Solaris Scans** : le « Mode 18+ » du site n'est pas activé → contenu classique (SFW) uniquement.
 - **Yurei Scan** : contenu mixte (SFW + 18+ selon les œuvres du site).
+- **Celestial Scan** : plateforme Node/Express sans anti-bot — lecteur en images directes (`/img/chapters/...`). Catalogue `/catalogue` (pagination `?page=`), recherche `?search=`, fiche + chapitres simples. Héberge plusieurs teams (dont Yurei Scan).
 
 ## Structure
 

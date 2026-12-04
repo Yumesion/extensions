@@ -205,6 +205,28 @@
             "message": null
           }
         ]
+      },
+      {
+        "name": "Celestial Scan",
+        "packageName": "eu.kanade.tachiyomi.extension.fr.celestialscan",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/Yumesion/extensions/main/apk/tachiyomi-fr.celestialscan-v1.6.1.apk",
+          "iconUrl": "https://raw.githubusercontent.com/Yumesion/extensions/main/icon-celestial.png"
+        },
+        "extensionLib": "1.6",
+        "versionCode": 106001,
+        "versionName": "1.6.1",
+        "contentWarning": "MIXED",
+        "sources": [
+          {
+            "id": 2245493334238551338,
+            "name": "Celestial Scan",
+            "language": "fr",
+            "homeUrl": "https://celestial-scan.com",
+            "mirrorUrls": [],
+            "message": null
+          }
+        ]
       }
     ]
   },
