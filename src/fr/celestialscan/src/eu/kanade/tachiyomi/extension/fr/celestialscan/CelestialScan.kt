@@ -46,7 +46,7 @@ abstract class CelestialScan : KeiSource() {
         return MangasPage(document.parseCards(), document.selectFirst("#cat-loadmore") != null)
     }
 
-    private fun Document.parseCards(): List<SManga> = select("div.card").mapNotNull { element ->
+    private fun Document.parseCards(): List<SManga> = select(".card").mapNotNull { element ->
         val link = element.selectFirst("a.card__cover") ?: return@mapNotNull null
         val img = link.selectFirst("img")
         val title = element.selectFirst(".card__reveal-title")?.text()
