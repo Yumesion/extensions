@@ -23,7 +23,7 @@ https://raw.githubusercontent.com/Yumesion/extensions/main/index.json
 | **ScanManga (non officiel)** | 🇫🇷 Français | 1.6.9 | MIXED | scan-manga.com |
 | **Solaris Scans** | 🇫🇷 Français | 1.6.2 | SAFE (SFW uniquement) | solaris-scans.fr |
 | **Yurei Scan** | 🇫🇷 Français | 1.6.2 | MIXED (SFW + 18+) | yurei-scan.fr |
-| **Celestial Scan** | 🇫🇷 Français | 1.6.1 | MIXED | celestial-scan.com |
+| **Celestial Scan** | 🇫🇷 Français | 1.6.2 | MIXED | celestial-scan.com |
 
 ## Notes par extension
 
