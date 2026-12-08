@@ -227,6 +227,28 @@
             "message": null
           }
         ]
+      },
+      {
+        "name": "Nebula Scans",
+        "packageName": "eu.kanade.tachiyomi.extension.fr.nebulascans",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/Yumesion/extensions/main/apk/tachiyomi-fr.nebulascans-v1.6.1.apk",
+          "iconUrl": "https://raw.githubusercontent.com/Yumesion/extensions/main/icon-nebulascans.png"
+        },
+        "extensionLib": "1.6",
+        "versionCode": 106001,
+        "versionName": "1.6.1",
+        "contentWarning": "MIXED",
+        "sources": [
+          {
+            "id": 8514406283382264835,
+            "name": "Nebula Scans",
+            "language": "fr",
+            "homeUrl": "https://www.nebula-scans.kdns.fr",
+            "mirrorUrls": [],
+            "message": null
+          }
+        ]
       }
     ]
   },
