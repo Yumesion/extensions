@@ -108,13 +108,13 @@ abstract class NebulaScans : KeiSource() {
     // ============================== Pages ==================================
 
     override suspend fun getPageList(chapter: SChapter): List<Page> {
-        val dto = client.get(
-            chaptersUrl()
-                .addQueryParameter("select", CHAPTER_PAGES_SELECT)
-                .addQueryParameter("id", "eq.${chapter.url}")
-                .build(),
-            apiHeaders,
-        ).parseAs<List<ChapterPagesDto>>().firstOrNull() ?: throw Exception("Chapitre introuvable")
+        val url = "$SUPABASE_URL/rest/v1/chapters".toHttpUrl().newBuilder()
+            .addQueryParameter("select", CHAPTER_PAGES_SELECT)
+            .addQueryParameter("published", "eq.true")
+            .addQueryParameter("id", "eq.${chapter.url}")
+            .build()
+        val dto = client.get(url, apiHeaders).parseAs<List<ChapterPagesDto>>().firstOrNull()
+            ?: throw Exception("Chapitre introuvable")
 
         return dto.pages.orEmpty().mapIndexed { index, raw -> Page(index, imageUrl = raw.toImageUrl()) }
     }
@@ -130,6 +130,7 @@ abstract class NebulaScans : KeiSource() {
     private fun chaptersUrl(): HttpUrl.Builder = "$SUPABASE_URL/rest/v1/chapters".toHttpUrl().newBuilder()
         .addQueryParameter("select", CHAPTER_LIST_SELECT)
         .addQueryParameter("published", "eq.true")
+        .addQueryParameter("order", "numero.desc")
 
     private fun SeriesDto.toSManga(): SManga = SManga.create().apply {
         url = slug
