@@ -249,6 +249,28 @@
             "message": null
           }
         ]
+      },
+      {
+        "name": "Noble Scans",
+        "packageName": "eu.kanade.tachiyomi.extension.fr.noblescans",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/Yumesion/extensions/main/apk/tachiyomi-fr.noblescans-v1.6.1.apk",
+          "iconUrl": "https://raw.githubusercontent.com/Yumesion/extensions/main/icon-noblescans.png"
+        },
+        "extensionLib": "1.6",
+        "versionCode": 106001,
+        "versionName": "1.6.1",
+        "contentWarning": "NSFW",
+        "sources": [
+          {
+            "id": 1554801063048923990,
+            "name": "Noble Scans",
+            "language": "fr",
+            "homeUrl": "https://noble-scans.com",
+            "mirrorUrls": [],
+            "message": null
+          }
+        ]
       }
     ]
   },

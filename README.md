@@ -25,6 +25,7 @@ https://raw.githubusercontent.com/Yumesion/extensions/main/index.json
 | **Yurei Scan** | 🇫🇷 Français | 1.6.2 | MIXED (SFW + 18+) | yurei-scan.fr |
 | **Celestial Scan** | 🇫🇷 Français | 1.6.3 | MIXED | celestial-scan.com |
 | **Nebula Scans** | 🇫🇷 Français | 1.6.1 | MIXED | www.nebula-scans.kdns.fr |
+| **Noble Scans** | 🇫🇷 Français | 1.6.1 | NSFW | noble-scans.com |
 
 ## Notes par extension
 
@@ -39,6 +40,7 @@ https://raw.githubusercontent.com/Yumesion/extensions/main/index.json
 - **Yurei Scan** : contenu mixte (SFW + 18+ selon les œuvres du site).
 - **Celestial Scan** : plateforme Node/Express sans anti-bot — lecteur en images directes (`/img/chapters/...`). Catalogue `/catalogue` (pagination `?page=`), recherche `?search=`, fiche + chapitres simples. Héberge plusieurs teams (dont Yurei Scan).
 - **Nebula Scans** : SPA Vite adossée à **Supabase** — les données (œuvres, chapitres, pages) sont lues via l'API REST PostgREST publique (`/rest/v1/series`, `/rest/v1/chapters`) avec la clé anon embarquée dans le client. Recherche serveur `ilike` sur le titre, lecteur en images directes (raw.githubusercontent / catbox).
+- **Noble Scans** : Next.js App Router — catalogue (`/catalogue?sort=popularity|new&page=&search=`) et fiche server-rendered (HTML parsé au jsoup), lecteur en payload RSC (`"pages"` extrait via `extractNextJs`). Dates de chapitres relatives (« Il y a 2 jours ») converties en timestamp. Contenu adulte (manhwa 18+).
 
 ## Structure
 
