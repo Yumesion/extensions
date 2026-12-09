@@ -25,7 +25,7 @@ https://raw.githubusercontent.com/Yumesion/extensions/main/index.json
 | **Yurei Scan** | 🇫🇷 Français | 1.6.2 | MIXED (SFW + 18+) | yurei-scan.fr |
 | **Celestial Scan** | 🇫🇷 Français | 1.6.3 | MIXED | celestial-scan.com |
 | **Nebula Scans** | 🇫🇷 Français | 1.6.1 | MIXED | www.nebula-scans.kdns.fr |
-| **Noble Scans** | 🇫🇷 Français | 1.6.1 | NSFW | noble-scans.com |
+| **Noble Scans** | 🇫🇷 Français | 1.6.2 | NSFW | noble-scans.com |
 
 ## Notes par extension
 

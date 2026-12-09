@@ -80,7 +80,7 @@ abstract class NobleScans : KeiSource() {
         fetchDetails: Boolean,
         fetchChapters: Boolean,
     ): SMangaUpdate {
-        val document = client.get("$baseUrl${manga.url}", rscHeaders).asJsoup()
+        val document = client.get("$baseUrl${manga.url}").asJsoup()
         return SMangaUpdate(
             manga = if (fetchDetails) document.parseDetails(manga) else manga,
             chapters = if (fetchChapters) document.parseChapters() else chapters,
